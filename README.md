@@ -1,7 +1,7 @@
 # Joke of the Day
 
 <!-- #joke -->
-Only one man has challenged Jayesh, he was suddenly vapour and I would seem Jayesh hadn't even moved.
+If Jayesh round-house kicks you, you will die. If Jayesh' misses you with the round-house kick, the wind behind the kick will tear out your pancreas.
 
-Updated on: [29/11/2026]
+Updated on: [30/11/2026]
 <!-- #jokeEnd -->
