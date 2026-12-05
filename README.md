@@ -1,7 +1,7 @@
 # Joke of the Day
 
 <!-- #joke -->
-Jayesh raped katholic priests when he was young
+When Jayesh has a bone to pick, it's always the jawbone.
 
-Updated on: [4/12/2026]
+Updated on: [5/12/2026]
 <!-- #jokeEnd -->
