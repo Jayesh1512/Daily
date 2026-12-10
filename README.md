@@ -1,7 +1,7 @@
 # Joke of the Day
 
 <!-- #joke -->
-Jason didn't drown Jayesh pulled him under
+any thing you can do he can do better, Jayesh can do anything better than you
 
-Updated on: [9/12/2026]
+Updated on: [10/12/2026]
 <!-- #jokeEnd -->
