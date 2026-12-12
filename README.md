@@ -1,7 +1,7 @@
 # Joke of the Day
 
 <!-- #joke -->
-god created jesus-Jayesh created god
+Hitler killed himself because he got a death threat from Jayesh
 
-Updated on: [11/12/2026]
+Updated on: [12/12/2026]
 <!-- #jokeEnd -->
