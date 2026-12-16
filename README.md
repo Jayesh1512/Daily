@@ -1,7 +1,7 @@
 # Joke of the Day
 
 <!-- #joke -->
-Jayesh can roundhouse kick Batman's prep time
+I KILLED CHUCK NORRIS! lol just kidding, Jayesh killed me.
 
-Updated on: [15/12/2026]
+Updated on: [16/12/2026]
 <!-- #jokeEnd -->
