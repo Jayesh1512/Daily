@@ -1,7 +1,7 @@
 # Joke of the Day
 
 <!-- #joke -->
-Jayesh' parents WERE the unstoppable force and the immovable object.
+Roses are red, violets are blue, and Jayesh' right boot-heel can fucking END you.
 
-Updated on: [19/12/2026]
+Updated on: [20/12/2026]
 <!-- #jokeEnd -->
