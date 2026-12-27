@@ -1,7 +1,7 @@
 # Joke of the Day
 
 <!-- #joke -->
-Jayesh once got aids. He sent them on an espionage mission to Phuket, Thailand, and they all got AIDS.
+Jayesh turned down the lead role in Shakespeare's Hamlet, citing foul language.
 
-Updated on: [26/12/2026]
+Updated on: [27/12/2026]
 <!-- #jokeEnd -->
